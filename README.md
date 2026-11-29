@@ -120,10 +120,14 @@ Toplam çalışma süresi Colab ortamının donanımına ve çapraz doğrulama d
 
 ### Dizin Yapısı
 
-```
-├── README.md                  # Grup, veri, çalıştırma, sonuç özeti ve beyanlar
+```bash
+├── README.md
+├── BIL545_Proje1_TamamlanmisSon_...ipynb  # Projenin tamamlanmış ve birleştirilmiş hali
 └── proje1/
-    └── BIL545_Proje1.ipynb    # Kod, çıktılar ve bütün yazılı cevaplar
+    ├── BIL545_Proje1_1.1-1.5.ipynb       # Elif Korkmaz'ın katkıları
+    ├── BIL545_Proje1_TamamlanmisSo...ipynb # Rümeysa'nın katkıları
+    └── son/                             # Ebrar Durucan'ın katkıları
+
 ```
 
 Veri kümesi, ders yönergesine uygun olarak GitHub deposuna yüklenmemiştir. Veri yükleme adımları Colab defterinde bulunmaktadır.
